@@ -24,10 +24,10 @@ The OCR JSON is used to extract many types of insights:
 - ...
 
 We use simple string matching algorithms to find patterns in the OCR text to generate new insights. These insights are stored in the PostgreSQL database.
-These new insights are now accessible to all annotation tools (Hunger Games, mobile apps,...), that can validate or not the insight. If the insight is validated, it's applied immediately and the product is updated through Product Opener API. Otherwise, no update is performed. In all cases, the insight is marked as annotated, so that it is not suggested to another annotater.
+These new insights are then accessible to all annotation tools (Hunger Games, mobile apps,...), that can validate or not the insight. If the insight is validated, it's applied immediately and the product is updated through Product Opener API. Otherwise, no update is performed. In all cases, the insight is marked as annotated, so that it is not suggested to another annotater.
 Some insights with high confidence are applied automatically, 10 minutes after import.
 
-Robotoff services also depends on MongoDB to fetch the product latest version.
+Robotoff is also notified by Product Opener every time a product is updated or deleted. This is used to delete insights associated with deleted products, or to update them accordingly.
 
 ## Other services
 
@@ -37,3 +37,4 @@ Robotoff also depends on the following services:
   - infer the product category from the product name, using an improved string matching algorithm.
   - perform spellcheck on ingredient lists
 - a Tensorflow Serving instance, used to serve object detection models (currently, only nutriscore).
+- MongoDB, to fetch the product latest version without querying Product Opener API.
