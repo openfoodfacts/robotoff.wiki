@@ -1,3 +1,6 @@
+The Robotoff doc is available [here](https://openfoodfacts.github.io/robotoff/)
+
+<!--
 # Contributing
 
 Contributions are welcome, and they are greatly appreciated! Every
@@ -121,3 +124,4 @@ Before you submit a pull request, check that it meets these guidelines:
     and make sure that the tests pass for all supported Python versions.
 
 This contributing page was adapted from [Pyswarms documentation](https://github.com/ljvmiranda921/pyswarms/blob/master/CONTRIBUTING.rst).
+-->
