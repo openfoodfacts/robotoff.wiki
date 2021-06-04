@@ -1,3 +1,5 @@
+The Robotoff doc is available [here](https://openfoodfacts.github.io/robotoff/)
+<!--
 # Services maintenance
 
 Robotoff is splitted in 3 services:
@@ -35,3 +37,4 @@ To start it again, `docker start robotoff_scheduler_1`.
 
 To display the logs of the container, `docker logs robotoff_scheduler_1`.
 Two options are often used: `-f` to follow output and `--tail n` to only display last n lines.
+-->
