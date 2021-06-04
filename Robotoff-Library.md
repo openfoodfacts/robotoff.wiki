@@ -1,3 +1,5 @@
+The Robotoff doc is available [here](https://openfoodfacts.github.io/robotoff/)
+<!--
 # Quickstart
 
 Robotoff is deployed on a web server, but is also distributed as a library.
@@ -80,3 +82,4 @@ print(brown_rice.get_synonyms('fr'))
 print(brown_rice.get_parents_hierarchy())
 # Output: [<TaxonomyNode en:rices>, <TaxonomyNode en:cereal-grains>, <TaxonomyNode en:cereals-and-their-products>, <TaxonomyNode en:cereals-and-potatoes>, <TaxonomyNode en:plant-based-foods>, <TaxonomyNode en:plant-based-foods-and-beverages>, <TaxonomyNode en:seeds>]
 ```
+-->
