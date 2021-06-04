@@ -1,3 +1,6 @@
+The Robotoff doc is available [here](https://openfoodfacts.github.io/robotoff/)
+
+<!--
 # Architecture
 
 ![Robotoff Architecture](assets/architecture.svg)
@@ -38,3 +41,4 @@ Robotoff also depends on the following services:
   - perform spellcheck on ingredient lists
 - a Tensorflow Serving instance, used to serve object detection models (currently, only nutriscore).
 - MongoDB, to fetch the product latest version without querying Product Opener API.
+-->
